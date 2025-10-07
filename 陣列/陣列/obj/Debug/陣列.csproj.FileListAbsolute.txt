@@ -1,0 +1,11 @@
+C:\Users\user\Desktop\陣列\陣列\bin\Debug\陣列.exe.config
+C:\Users\user\Desktop\陣列\陣列\bin\Debug\陣列.exe
+C:\Users\user\Desktop\陣列\陣列\bin\Debug\陣列.pdb
+C:\Users\user\Desktop\陣列\陣列\obj\Debug\陣列.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\陣列\陣列\obj\Debug\陣列.Form1.resources
+C:\Users\user\Desktop\陣列\陣列\obj\Debug\陣列.Properties.Resources.resources
+C:\Users\user\Desktop\陣列\陣列\obj\Debug\陣列.csproj.GenerateResource.cache
+C:\Users\user\Desktop\陣列\陣列\obj\Debug\陣列.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\陣列\陣列\obj\Debug\陣列.exe
+C:\Users\user\Desktop\陣列\陣列\obj\Debug\陣列.pdb
+C:\Users\user\Desktop\陣列\陣列\obj\Debug\陣列.exe.config
